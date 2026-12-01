@@ -18,7 +18,7 @@
     overflow: hidden;
 }
 .chat-header {
-    background: linear-gradient(135deg, #6b8c9a 0%, #5C6F80 100%);
+    background: linear-gradient(135deg, #C23E73 0%, #86396E 100%);
     color: white;
     text-align: center;
     display: flex;
@@ -43,9 +43,10 @@
     word-wrap: break-word;
 }
 .user-message {
-    background-color: #EBF2F7;
+    background-color: #C23E73;
     align-self: flex-end; 
     margin-left: auto;
+    color: white;
 }
 .bot-message {
     background-color: #F5F7F9;
@@ -65,7 +66,7 @@
     margin-right: 10px;
 }
 .chat-input button {
-    background: linear-gradient(135deg, #6b8c9a 0%, #5C6F80 100%);
+    background: linear-gradient(135deg,  #C23E73 0%, #86396E 100%);
     color: white;
     border: none;
     padding: 10px 15px;
@@ -74,7 +75,7 @@
     transition: background 0.3s ease;
 }
 .chat-input button:hover {
-    background: linear-gradient(135deg, #5a7b89 0%, #4A5B6B 100%);
+    background: linear-gradient(135deg,  #C23E73 0%, #86396E 100%);
 }
 #loading-spinner {
     display: none;

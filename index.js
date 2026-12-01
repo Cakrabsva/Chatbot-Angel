@@ -67,7 +67,7 @@ app.post('/api/start-chat', async (req, res) => {
 
     res.json({
       userId,
-      initialBotMessage: "Hello! I'm Cakra Bilisairo's chatbot. You can ask me anything.",
+      initialBotMessage: "Hello! I'm Angel's chatbot. You can ask me anything.",
       message: 'Chat session started!',
     })
   } catch (err) {
